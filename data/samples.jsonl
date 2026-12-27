@@ -1,0 +1,10 @@
+{"input": "Fridge not cooling, ghar City Mall ke paas hai, subah 9 baje aao", "output": {"appliance": "fridge", "problem": "not_cooling", "landmark": "city mall", "preferred_slot": "09:00"}}
+{"input": "AC band hai, kal 1 baje theek rahega, near railway station", "output": {"appliance": "ac", "problem": "not_working", "landmark": "railway station", "preferred_slot": "13:00"}}
+{"input": "Washing machine se paani leak ho raha hai, shaam 5 baje", "output": {"appliance": "washing_machine", "problem": "water_leakage", "landmark": null, "preferred_slot": "17:00"}}
+{"input": "TV not turning on, please come at 11, opposite bus stand", "output": {"appliance": "tv", "problem": "not_working", "landmark": "bus stand", "preferred_slot": "11:00"}}
+{"input": "Microwave mein awaaz aa rahi hai, dopahar 3 baje aana", "output": {"appliance": "microwave", "problem": "noise", "landmark": null, "preferred_slot": "15:00"}}
+{"input": "Geyser ka paani garam nahi ho raha, morning 9 baje, near school", "output": {"appliance": "geyser", "problem": "not_working", "landmark": "school", "preferred_slot": "09:00"}}
+{"input": "फ्रिज ठंडा नहीं कर रहा, सुबह 11 बजे आओ, मंदिर के पास", "output": {"appliance": "fridge", "problem": "not_cooling", "landmark": "मंदिर", "preferred_slot": "11:00"}}
+{"input": "एसी से जलने की smell आ रही है, urgent hai", "output": {"appliance": "ac", "problem": "burning_smell", "landmark": null, "preferred_slot": null, "urgent": true}}
+{"input": "Come sometime after lunch, maybe, washing machine band hai", "output": {"appliance": "washing_machine", "problem": "not_working", "landmark": null, "preferred_slot": "afternoon", "slot_confidence": "low"}}
+{"input": "Actually I will not be home tomorrow, reschedule to 5 baje, TV issue hai", "output": {"appliance": "tv", "problem": null, "landmark": null, "preferred_slot": "17:00", "not_home": true}}
